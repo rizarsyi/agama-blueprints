@@ -163,7 +163,8 @@
                         }
                     }
                 }
-            }
+            },
+            "com.gluu.agama.inji.verifyData": {}
         },
         "name": "agama-inji-wallet"
     }
